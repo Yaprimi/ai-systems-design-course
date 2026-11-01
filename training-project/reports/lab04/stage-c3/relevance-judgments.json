@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "designated human evaluator": "Mykhailo Yapryntsev, designated human evaluator",
+  "judged evaluation cases": [
+    {
+      "evaluation case": "Evaluation Case A",
+      "relevance judging basis": "A retrieval unit must explain which data identify the originating record, the originating record version, and the exact location of the supporting passage.",
+      "returned retrieval units judged": [
+        "F-B"
+      ],
+      "relevance judgments": [
+        {
+          "stable retrieval identifier": "F-B",
+          "relevance judgment": "not relevant",
+          "rationale": "F-B is the proposal-run receipt of record R-B. It records the source and version of the model used to produce a concept proposal and itself states that it does not locate the evidence passage. It does not explain which data identify the originating record, the originating record version, and the exact location of the supporting passage, which an auditor tracing an excerpt to its origin and revision needs, so the relevance judging basis is not satisfied."
+        }
+      ]
+    },
+    {
+      "evaluation case": "Evaluation Case B",
+      "relevance judging basis": "A retrieval unit must explain which data identify the originating record, the originating record version, and the exact location of the supporting passage.",
+      "returned retrieval units judged": [
+        "F-B"
+      ],
+      "relevance judgments": [
+        {
+          "stable retrieval identifier": "F-B",
+          "relevance judgment": "not relevant",
+          "rationale": "F-B identifies the source and version of the model used to produce a concept proposal rather than the source and version that identify the supporting passage, and it states that it does not locate the evidence passage. It does not explain the originating record, the originating record version, and the exact location of the supporting passage, so the relevance judging basis is not satisfied."
+        }
+      ]
+    }
+  ],
+  "observation boundary": "relevance judgments over returned retrieval units; no retrieval metric"
+}
