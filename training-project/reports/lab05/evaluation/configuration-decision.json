@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "shared experiment protocol id": "SEP-05-1",
+  "bounded configuration decision": "adopt the candidate configuration",
+  "decision rationale": "Both configuration roles reached a rubric pass rate of 1.00 (3 of 3 judged outputs each), acceptance conditions 1 to 4 were satisfied for both roles with maximum elapsed time 135.235 s for the candidate configuration against the 330.0 s limit and maximum review effort 2.0 minutes against the 5 minute limit, and condition 5 was not evaluated because token usage is not available from the AGY adapter. The decision applies only to the three development evaluation cases and does not authorize any change to the canonical knowledge collection.",
+  "rubric pass rates": {
+    "experiment baseline": 1.0,
+    "candidate configuration": 1.0
+  },
+  "candidate configuration role outcome": "adoption permitted",
+  "experiment baseline role outcome": "retention permitted",
+  "scope": "The bounded configuration decision rests on the declared development evaluation cases and supplies no held-out evidence.",
+  "authority boundary": "The bounded configuration decision does not select a retrieval configuration and authorizes no write to the canonical knowledge collection.",
+  "recorded by": "yapryntsev"
+}

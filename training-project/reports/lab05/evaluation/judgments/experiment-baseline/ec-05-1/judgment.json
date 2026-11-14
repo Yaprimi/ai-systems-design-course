@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "shared experiment protocol id": "SEP-05-1",
+  "configuration role": "experiment baseline",
+  "evaluation case id": "EC-05-1",
+  "outcome type": "candidate concept definition",
+  "rubric check": "Candidate concept definition check",
+  "human evaluator judgment": "pass",
+  "judgment rationale": "Both claims C-1 and C-2 were compared with selected retrieval unit F-A. C-1 repeats sentence 1 of F-A verbatim. C-2 restates sentence 2 of F-A with the link expanded to A provenance link and adds no source fact. Each claim citation repeats its claim id and names F-A.",
+  "review minutes": 2.0,
+  "outcome sha256": "fca6b16d9205ee2556961d215ae646ef231f2ce6e60b1f5c16872f0472c3ca75",
+  "recorded by": "yapryntsev",
+  "authority boundary": "The recorded judgment is not an authorization to change the canonical knowledge collection."
+}
