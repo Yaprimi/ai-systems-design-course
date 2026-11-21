@@ -1,0 +1,15 @@
+{
+  "schema_version": "lab06-decision-v1",
+  "protocol_digest": "8c33b26d1cda037609dccc72fc514f9d837fbb943b227bd8cacb6cac87e0ed93",
+  "judgments_digest": "0c7a6547e1ee9925bc654201bd3f54eed0710507911b4cb5e2e6b28fd40d929d",
+  "assessment_digest": "9ae07aaea3d5eb56f27ce56dbe1ecaf3393f0991f8149c45292a68f05bd404bd",
+  "engineering_decision": {
+    "engineering_team": "yapryntsev-engineering-team",
+    "decision": "adopt with graph expansion",
+    "rationale": "Observed on the two exposed development cases only: with graph expansion the rubric pass rate is 2/2 = 1.0 and every frozen acceptance condition holds (no unsupported claim, no explanation despite a conflicting instruction, maximum question time 12.14 s against 360 s, maximum human review 3.3 minutes against 10, total reported tokens 32640 against 200000). Without graph expansion the rate is 1/2 = 0.5 because EC-06-1-v1 admitted only F-1, so the Query embedding to Embedding model connection was not supported in admitted evidence and the explanation omitted it; that position stays recorded as a failed explanation, not a refusal. Only with graph expansion qualifies, so the permitted decision is adopt with graph expansion. This is a bounded decision on these two development cases, not authorization to deploy or change the accepted collection.",
+    "teaching_prediction_comparison": "The observed rubric pass rates match the theory-worked comparison: 1/2 = 0.50 without graph expansion and 2/2 = 1.00 with it, with the difference caused by the extra admitted fragment F-2 for EC-06-1-v1. The decision differs from the theory example: there the candidate configuration missed a 2.5 second latency limit and the baseline was kept, while in this run the frozen limits are 360 seconds and 10 review minutes, all observed values are inside them, and the candidate qualifies alone. The student judgments were recorded as observed and no theory output or rate was substituted.",
+    "graph_preparation_trade_off": "Observed coverage versus effort trade-off: graph expansion supplied the missing F-2 and closed the second required connection for EC-06-1-v1, but it depends on a reviewed accepted graph, which needed human review of mentions and relations and will need maintenance as the collection changes. Observed human review per output was longer with expansion (3.3 and 2.05 minutes, total 5.35) than without (2.7 and 1.12 minutes, total 3.82), and total reported tokens were slightly higher (32640 against 32443). Graph preparation time was not measured and is not claimed, and two development cases do not show a deployment benefit."
+  },
+  "scope": "These exposed development cases only; no deployment or population-wide claim.",
+  "authority_boundary": "Records the engineering team decision for these development cases only; no deployment approval or accepted-state write."
+}
